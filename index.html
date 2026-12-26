@@ -3,14 +3,12 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
-    <title>MindTech Industries · African Quantum AI</title>
+    <title>MindTech Industries · African Quantum Utility · Sovereign Deep-Tech</title>
 
     <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Bebas+Neue&family=Rajdhani:wght@300;400;600;700&display=swap');
-
         :root {
             --black: #020407;
             --deep: #050c14;
@@ -85,17 +83,9 @@
         }
 
         @keyframes sweep {
-            0% {
-                top: 0;
-                opacity: 1;
-            }
-            95% {
-                opacity: 0.3;
-            }
-            100% {
-                top: 100vh;
-                opacity: 0;
-            }
+            0% { top: 0; opacity: 1; }
+            95% { opacity: 0.3; }
+            100% { top: 100vh; opacity: 0; }
         }
 
         .corner {
@@ -106,40 +96,18 @@
             border-style: solid;
             z-index: 500;
         }
-        .corner-tl {
-            top: 16px;
-            left: 16px;
-            border-width: 2px 0 0 2px;
-        }
-        .corner-tr {
-            top: 16px;
-            right: 16px;
-            border-width: 2px 2px 0 0;
-        }
-        .corner-bl {
-            bottom: 16px;
-            left: 16px;
-            border-width: 0 0 2px 2px;
-        }
-        .corner-br {
-            bottom: 16px;
-            right: 16px;
-            border-width: 0 2px 2px 0;
-        }
+        .corner-tl { top: 16px; left: 16px; border-width: 2px 0 0 2px; }
+        .corner-tr { top: 16px; right: 16px; border-width: 2px 2px 0 0; }
+        .corner-bl { bottom: 16px; left: 16px; border-width: 0 0 2px 2px; }
+        .corner-br { bottom: 16px; right: 16px; border-width: 0 2px 2px 0; }
 
         .blink-title {
             animation: blinkText 3s infinite;
             display: inline-block;
         }
         @keyframes blinkText {
-            0%,
-            90%,
-            100% {
-                opacity: 1;
-            }
-            95% {
-                opacity: 0.1;
-            }
+            0%, 90%, 100% { opacity: 1; }
+            95% { opacity: 0.1; }
         }
 
         .wrapper {
@@ -160,16 +128,12 @@
             padding: 28px 32px;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
         }
-        .glass-card:hover {
+        .glass-card:hover, .glass-card.gold-border:hover {
             border-color: var(--glow-gold);
             box-shadow: 0 0 40px var(--gold-glow);
         }
         .glass-card.gold-border {
             border-color: rgba(212, 175, 55, 0.2);
-        }
-        .glass-card.gold-border:hover {
-            border-color: var(--glow-gold);
-            box-shadow: 0 0 40px var(--gold-glow);
         }
 
         .glass-btn {
@@ -250,9 +214,7 @@
             color: var(--white);
             line-height: 1;
         }
-        .logo .blink-title {
-            color: var(--glow-gold);
-        }
+        .logo .blink-title { color: var(--glow-gold); }
         .logo-sub {
             font-family: 'Share Tech Mono', monospace;
             font-size: 10px;
@@ -302,15 +264,8 @@
             animation: pulse-dot 1.5s infinite;
         }
         @keyframes pulse-dot {
-            0%,
-            100% {
-                opacity: 1;
-                transform: scale(1);
-            }
-            50% {
-                opacity: 0.3;
-                transform: scale(0.8);
-            }
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.3; transform: scale(0.8); }
         }
 
         .hero {
@@ -325,9 +280,7 @@
         .hero::before {
             content: '';
             position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
+            top: 0; left: 0; right: 0;
             height: 1px;
             background: linear-gradient(90deg, var(--glow-gold), var(--glow-cyan), transparent);
             opacity: 0.6;
@@ -347,9 +300,7 @@
             color: var(--white);
             line-height: 1.1;
         }
-        .hero-title .blink-title {
-            color: var(--glow-gold);
-        }
+        .hero-title .blink-title { color: var(--glow-gold); }
         .hero-desc {
             font-size: 16px;
             color: var(--text);
@@ -358,9 +309,7 @@
             line-height: 1.6;
             font-weight: 300;
         }
-        .hero-desc strong {
-            color: var(--glow-gold);
-        }
+        .hero-desc strong { color: var(--glow-gold); }
 
         .stats-row {
             display: grid;
@@ -397,10 +346,10 @@
             text-transform: uppercase;
         }
 
-        /* ===== PLATFORM GRID WITH LOGOS ===== */
+        /* ===== PLATFORM GRID WITH LOGOS (4 CORE PLATFORMS) ===== */
         .platform-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 24px;
             margin-top: 20px;
         }
@@ -409,7 +358,7 @@
             backdrop-filter: blur(12px);
             border: 1px solid var(--glass-border);
             border-radius: 20px;
-            padding: 24px;
+            padding: 28px 24px;
             text-align: center;
             transition: all 0.3s;
             text-decoration: none;
@@ -424,11 +373,11 @@
             box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
         }
         .platform-item .platform-logo {
-            height: 60px;
+            height: 64px;
             width: auto;
             max-width: 180px;
             object-fit: contain;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
             filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.1));
             transition: filter 0.3s, transform 0.3s;
         }
@@ -438,7 +387,7 @@
         }
         .platform-item .name {
             font-family: 'Bebas Neue', sans-serif;
-            font-size: 22px;
+            font-size: 24px;
             color: var(--white);
             letter-spacing: 1px;
         }
@@ -449,7 +398,7 @@
         }
         .platform-item .status {
             display: inline-block;
-            margin-top: 12px;
+            margin-top: 14px;
             padding: 4px 16px;
             border-radius: 40px;
             background: rgba(0, 255, 136, 0.08);
@@ -521,9 +470,7 @@
             padding: 48px;
             margin-top: 40px;
         }
-        .form-group {
-            margin-bottom: 20px;
-        }
+        .form-group { margin-bottom: 20px; }
         .form-group label {
             display: block;
             font-family: 'Share Tech Mono', monospace;
@@ -584,10 +531,7 @@
             transform: translateX(-50%) translateY(0);
             pointer-events: auto;
         }
-        .toast i {
-            margin-right: 12px;
-            color: var(--glow-gold);
-        }
+        .toast i { margin-right: 12px; color: var(--glow-gold); }
 
         .footer {
             border-top: 1px solid var(--glass-border);
@@ -627,9 +571,7 @@
             opacity: 0.7;
             transition: opacity 0.3s;
         }
-        .footer-logos img:hover {
-            opacity: 1;
-        }
+        .footer-logos img:hover { opacity: 1; }
         .footer-quantum {
             font-family: 'Share Tech Mono', monospace;
             font-size: 9px;
@@ -652,7 +594,7 @@
             align-items: center;
             gap: 10px;
             text-decoration: none;
-            color: var(--text-primary);
+            color: var(--white);
             font-family: 'Share Tech Mono', monospace;
             font-size: 11px;
             transition: all 0.3s;
@@ -662,9 +604,7 @@
             transform: translateY(-3px);
             box-shadow: 0 8px 20px var(--gold-glow);
         }
-        .paper-btn i {
-            color: var(--glow-gold);
-        }
+        .paper-btn i { color: var(--glow-gold); }
 
         .video-wrapper {
             position: relative;
@@ -684,7 +624,6 @@
             border: none;
         }
 
-        /* Form Submit Success/Error States */
         .form-submit-success {
             background: rgba(0, 204, 136, 0.1);
             border: 1px solid rgba(0, 204, 136, 0.3);
@@ -693,9 +632,7 @@
             margin-top: 16px;
             display: none;
         }
-        .form-submit-success.show {
-            display: block;
-        }
+        .form-submit-success.show { display: block; }
         .form-submit-error {
             background: rgba(255, 0, 0, 0.1);
             border: 1px solid rgba(255, 0, 0, 0.3);
@@ -704,11 +641,8 @@
             margin-top: 16px;
             display: none;
         }
-        .form-submit-error.show {
-            display: block;
-        }
+        .form-submit-error.show { display: block; }
 
-        /* Timeline */
         .timeline-item {
             display: flex;
             gap: 20px;
@@ -727,9 +661,7 @@
             min-width: 80px;
             line-height: 1.2;
         }
-        .timeline-content {
-            flex: 1;
-        }
+        .timeline-content { flex: 1; }
         .timeline-content h4 {
             font-family: 'Bebas Neue', sans-serif;
             font-size: 18px;
@@ -742,105 +674,40 @@
             line-height: 1.6;
             margin-top: 4px;
         }
-        .timeline-content .highlight {
-            color: var(--glow-gold);
-        }
+        .timeline-content .highlight { color: var(--glow-gold); }
 
         @media (max-width: 992px) {
-            .stats-row {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            .hero-title {
-                font-size: 40px;
-            }
-            .form-row {
-                grid-template-columns: 1fr;
-            }
+            .stats-row { grid-template-columns: repeat(2, 1fr); }
+            .hero-title { font-size: 40px; }
+            .form-row { grid-template-columns: 1fr; }
         }
         @media (max-width: 768px) {
-            .header {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-            }
-            .header-right {
-                align-items: center;
-            }
-            .logo-block {
-                flex-direction: column;
-            }
-            .logo-img {
-                height: 55px;
-            }
-            .hero {
-                padding: 24px;
-            }
-            .hero-title {
-                font-size: 32px;
-            }
-            .hero-desc {
-                font-size: 14px;
-            }
-            .stats-row {
-                grid-template-columns: 1fr 1fr;
-                gap: 10px;
-            }
-            .form-section {
-                padding: 24px;
-            }
-            .footer {
-                flex-direction: column;
-                text-align: center;
-            }
-            .footer-right {
-                text-align: center;
-            }
-            .footer-logos {
-                gap: 12px;
-            }
-            .footer-logos img {
-                height: 28px;
-            }
-            .timeline-item {
-                flex-direction: column;
-                gap: 4px;
-            }
-            .timeline-year {
-                font-size: 22px;
-                min-width: auto;
-            }
-            .ibm-grid {
-                grid-template-columns: 1fr;
-            }
-            .platform-item .platform-logo {
-                height: 50px;
-                max-width: 150px;
-            }
+            .header { flex-direction: column; align-items: center; text-align: center; }
+            .header-right { align-items: center; }
+            .logo-block { flex-direction: column; }
+            .logo-img { height: 55px; }
+            .hero { padding: 24px; }
+            .hero-title { font-size: 32px; }
+            .hero-desc { font-size: 14px; }
+            .stats-row { grid-template-columns: 1fr 1fr; gap: 10px; }
+            .form-section { padding: 24px; }
+            .footer { flex-direction: column; text-align: center; }
+            .footer-right { text-align: center; }
+            .footer-logos { gap: 12px; }
+            .footer-logos img { height: 28px; }
+            .timeline-item { flex-direction: column; gap: 4px; }
+            .timeline-year { font-size: 22px; min-width: auto; }
+            .ibm-grid { grid-template-columns: 1fr; }
+            .platform-item .platform-logo { height: 50px; max-width: 150px; }
         }
         @media (max-width: 480px) {
-            .logo {
-                font-size: 28px;
-            }
-            .hero-title {
-                font-size: 26px;
-            }
-            .stat-value {
-                font-size: 28px;
-            }
-            .platform-grid {
-                grid-template-columns: 1fr;
-            }
-            .footer-logos img {
-                height: 22px;
-            }
-            .ibm-btn {
-                font-size: 12px;
-                padding: 12px 16px;
-            }
-            .platform-item .platform-logo {
-                height: 45px;
-                max-width: 130px;
-            }
+            .logo { font-size: 28px; }
+            .hero-title { font-size: 26px; }
+            .stat-value { font-size: 28px; }
+            .platform-grid { grid-template-columns: 1fr; }
+            .footer-logos img { height: 22px; }
+            .ibm-btn { font-size: 12px; padding: 12px 16px; }
+            .platform-item .platform-logo { height: 45px; max-width: 130px; }
         }
     </style>
 </head>
@@ -860,17 +727,17 @@
             <div class="logo-block">
                 <img src="https://i.postimg.cc/zXW78GNH/Mind-Tech-Transparent-Logo.png" alt="MindTech Industries" class="logo-img" onerror="this.src='https://placehold.co/70x70/0066FF/white?text=MT'" />
                 <div class="logo-text-group">
-                    <div class="logo-eyebrow">⚡ SOVEREIGN DEEP-TECH · IBM VERIFIED</div>
+                    <div class="logo-eyebrow">⚡ SOVEREIGN DEEP-TECH · IBM VERIFIED · ENSAFRICA</div>
                     <div class="logo">
                         <span class="blink-title">MindTech</span> Industries
                     </div>
-                    <div class="logo-sub">AFRICAN QUANTUM UTILITY</div>
+                    <div class="logo-sub">AFRICAN QUANTUM UTILITY · SA READY FOR Q-DAY</div>
                 </div>
             </div>
             <div class="header-right">
                 <div class="quantum-badge-top">
                     <i class="fas fa-shield-alt"></i>
-                    CHSH S=2.76 · 98.4% · SA 2026/05142
+                    2 SA PATENTS · CHSH S=2.76 · 98.4%
                 </div>
                 <div class="status-badge">
                     <span class="status-dot"></span>
@@ -882,16 +749,16 @@
 
         <!-- ===== HERO ===== -->
         <section class="hero glass-card gold-border">
-            <div class="hero-eyebrow blink-title">⚛️ AFRICA'S QUANTUM FUTURE · BUILT TODAY</div>
+            <div class="hero-eyebrow blink-title">⚛️ A WORKING QUANTUM PROTOTYPE BY END 2026 · DELIVERED · PATENTED · ROUTING LIVE TRAFFIC</div>
             <h1 class="hero-title">
                 <span class="blink-title">Quantum</span> Utility for the <span class="blink-title">Real</span> World
             </h1>
             <p class="hero-desc">
                 <strong>Hardware-verified · Patent-protected · Live</strong><br />
-                MindTech Industries is the first quantum technology company with hardware-verified quantum entanglement — CHSH S=2.76, confirmed on IBM Kingston and IBM Torino processors, 38% above the classical bound.
+                MindTech Industries has delivered <strong>two South African patent applications</strong> — drafted and prosecuted through ENSafrica by <strong>Dr. Bernard Dippenaar</strong> — alongside hardware-verified quantum entanglement on IBM Kingston and IBM Torino processors: <strong>CHSH S=2.76</strong>, 38% above the classical bound.
             </p>
             <p class="hero-desc" style="margin-top:8px;font-size:14px;">
-                Built from Johannesburg, Gauteng, we have filed <strong>South African Patent 2026/05142</strong> through ENSafrica — the continent's top-tier IP firm — covering an adaptive learning ecosystem with integrated safety monitoring and quantum-secure verification.
+                Built in Johannesburg, Gauteng. <strong>SA Patent 2026/05142</strong> (filed 12 May 2026) + <strong>Second Patent</strong> (Form P3 & Confirmatory Deed of Assignment signed Dec 2026; ENSafrica Matter 0564929; PCT deadline 12 May 2027). CIPC 2025/276441/07 · B-BBEE Level 1.
             </p>
         </section>
 
@@ -928,7 +795,7 @@
                     <i class="fas fa-microchip" style="color: var(--primary);"></i>
                     <div class="ibm-detail">
                         <span class="label">IBM Torino</span>
-                        <span class="sub">133 qubits · 24 Dec 2025</span>
+                        <span class="sub">133 qubits · Job d55p3jgnsj9s73b2lj0</span>
                     </div>
                     <span class="chip">98.4%</span>
                 </a>
@@ -936,7 +803,7 @@
                     <i class="fas fa-microchip" style="color: var(--secondary);"></i>
                     <div class="ibm-detail">
                         <span class="label">IBM Kingston</span>
-                        <span class="sub">156 qubits · 25 Jun 2026</span>
+                        <span class="sub">156 qubits · Job d8uhvl4bp3hs738628cg</span>
                     </div>
                     <span class="chip">98.4%</span>
                 </a>
@@ -951,8 +818,39 @@
             </div>
         </section>
 
-        <!-- ===== HERITAGE / TIMELINE SECTION ===== -->
-        <section class="glass-card gold-border" style="margin-bottom: 40px;">
+        <!-- ===== 4 CORE LIVE APPLICATIONS ONLY ===== -->
+        <h2 style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px;color:var(--white);margin:20px 0 10px;">
+            <i class="fas fa-cube" style="color:var(--glow-gold);"></i> Our Sovereign Quantum Stack
+        </h2>
+        <div class="platform-grid">
+            <a href="https://spontaneous-fairy-11ae26.netlify.app" target="_blank" class="platform-item">
+                <img src="https://i.postimg.cc/RVnfKspQ/Khensani-Transparent-Logo.png" alt="Khensani AI" class="platform-logo">
+                <span class="name">Khensani AI</span>
+                <span class="desc">Quantum-powered Education · Human-in-the-loop</span>
+                <span class="status">✅ Live</span>
+            </a>
+            <a href="https://entangleguard.onrender.com" target="_blank" class="platform-item">
+                <img src="https://i.postimg.cc/44m1NBFY/Entangle-Guard-New-Logo-image-3-removebg-preview.png" alt="EntangleGuard" class="platform-logo">
+                <span class="name">EntangleGuard</span>
+                <span class="desc">Quantum-secure Communications · 8 Backends</span>
+                <span class="status">✅ Live</span>
+            </a>
+            <a href="https://tensora-539r.onrender.com" target="_blank" class="platform-item">
+                <img src="https://iili.io/COoSb7n.png" alt="Tensora — Quantum-Inspired Drug Discovery" class="platform-logo">
+                <span class="name">Tensora</span>
+                <span class="desc">Quantum Drug Discovery · MPS Tensor Network</span>
+                <span class="status">✅ Live</span>
+            </a>
+            <a href="https://luvuno-quantum-chat-africa-os.onrender.com" target="_blank" class="platform-item">
+                <img src="https://i.postimg.cc/yYPDHtky/Luvuno-Quantum-Chat-image-removebg-preview.png" alt="Luvuno Quantum" class="platform-logo">
+                <span class="name">Luvuno Quantum</span>
+                <span class="desc">Sovereign Edge AI · Compliance Proxy</span>
+                <span class="status">✅ Live</span>
+            </a>
+        </div>
+
+        <!-- ===== TIMELINE ===== -->
+        <section class="glass-card gold-border" style="margin-top:40px;margin-bottom: 40px;">
             <h2 style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px;color:var(--glow-gold);margin-bottom:8px;">
                 <i class="fas fa-timeline"></i> The 20-Year Road to Africa's Quantum OS
             </h2>
@@ -960,7 +858,6 @@
                 Twenty years of studying how systems fail, how businesses break, how people are left behind — and then building the quantum infrastructure to fix all of it.
             </p>
 
-            <!-- TIMELINE -->
             <div class="timeline-item">
                 <div class="timeline-year">1998</div>
                 <div class="timeline-content">
@@ -1021,7 +918,7 @@
                 <div class="timeline-year">2026</div>
                 <div class="timeline-content">
                     <h4>The Proof</h4>
-                    <p><span class="highlight">South African Patent 2026/05142 filed — 12 May 2026.</span> IBM Quantum verifications on Torino and Kingston processors. <span class="highlight">CHSH S=2.76. 38% above the classical bound.</span> MQOS TERERAI v2.1 deployed publicly. Six quantum applications live. Africa's first quantum operating system — built by a self-taught inventor over twenty years of refusal to stop.</p>
+                    <p><span class="highlight">South African Patent 2026/05142 filed — 12 May 2026.</span> Second patent drafted and prosecuted by Dr. Bernard Dippenaar at ENSafrica (Form P3 & Deed signed Dec 2026). IBM Quantum verifications on Torino and Kingston processors. <span class="highlight">CHSH S=2.76. 38% above the classical bound.</span> MQOS TERERAI v2.1 deployed. Africa's first quantum operating system — built by a self-taught inventor over twenty years of refusal to stop.</p>
                 </div>
             </div>
 
@@ -1033,74 +930,6 @@
                 </p>
             </div>
         </section>
-
-        <!-- ===== PLATFORM GRID WITH LOGOS ===== -->
-        <h2 style="font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px;color:var(--white);margin:20px 0 10px;">
-            <i class="fas fa-cube" style="color:var(--glow-gold);"></i> Our Quantum Stack
-        </h2>
-        <div class="platform-grid">
-            <a href="https://quantum-nature-modules.onrender.com" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/QtyvGF3B/Quantum-AI-image-logo-removebg-preview.png" alt="Quantum AI Hub" class="platform-logo">
-                <span class="name">Quantum AI Hub</span>
-                <span class="desc">Climate · Biodiversity · Agriculture</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://symphonious-pothos-042c80.netlify.app" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/RVnfKspQ/Khensani-Transparent-Logo.png" alt="Khensani AI" class="platform-logo">
-                <span class="name">Khensani AI</span>
-                <span class="desc">Quantum-powered Education</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://entangleguard.onrender.com" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/44m1NBFY/Entangle-Guard-New-Logo-image-3-removebg-preview.png" alt="EntangleGuard" class="platform-logo">
-                <span class="name">EntangleGuard</span>
-                <span class="desc">Quantum-secure Communications</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://tensora-539r.onrender.com" target="_blank" class="platform-item">
-                <img src="https://iili.io/COoSb7n.png" alt="Tensora — Quantum-Inspired Drug Discovery" class="platform-logo">
-                <span class="name">Tensora</span>
-                <span class="desc">Quantum Drug Discovery · MPS Tensor Network</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://mindcell-frontend.onrender.com" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/RV2KrbsB/Uy-K56e-Tmia4km8y-CEQCey-removebg-preview.png" alt="MindCell™" class="platform-logo">
-                <span class="name">MindCell™</span>
-                <span class="desc">Quantum Power Predictor</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://luvuno-quantum-chat-africa-os.onrender.com" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/yYPDHtky/Luvuno-Quantum-Chat-image-removebg-preview.png" alt="Luvuno Quantum" class="platform-logo">
-                <span class="name">Luvuno Quantum</span>
-                <span class="desc">Sovereign Edge AI</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://quantum-alpha-frontend.onrender.com" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/sxBJ9S19/Quantum-Alpha-logo-1.png" alt="Quantum Alpha Engine" class="platform-logo">
-                <span class="name">Quantum Alpha Engine</span>
-                <span class="desc">Financial Intelligence</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://quantum-internet-42yz.onrender.com" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/8PNSz17S/Quantum-INTERNERT-logo-1.png" alt="Quantum Internet" class="platform-logo">
-                <span class="name">Quantum Internet</span>
-                <span class="desc">JHB ↔ PTA QKD Link</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <!-- NEW PLATFORMS ADDED -->
-            <a href="https://blacksky-qpay-v1.onrender.com/" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/Fz12L2tF/QPay-image.png" alt="QPay" class="platform-logo">
-                <span class="name">QPay</span>
-                <span class="desc">Quantum-secure Payments</span>
-                <span class="status">✅ Live</span>
-            </a>
-            <a href="https://quantum-ai-platform-x5lb.onrender.com/" target="_blank" class="platform-item">
-                <img src="https://i.postimg.cc/T3ytnBqN/KD-LOGO-IMAGE-removebg-preview.png" alt="Quantum AI Platform" class="platform-logo">
-                <span class="name">Quantum AI Platform</span>
-                <span class="desc">Next-Gen AI · Quantum Enhanced</span>
-                <span class="status">✅ Live</span>
-            </a>
-        </div>
 
         <!-- ===== SCIENCE PAPERS ===== -->
         <section class="glass-card gold-border" style="margin-top:30px;">
@@ -1131,7 +960,7 @@
                 <iframe id="youtubePlayer" src="https://www.youtube.com/embed/fUnC-Ws5KW0?autoplay=1&rel=0&modestbranding=1&showinfo=0&controls=1&iv_load_policy=3" title="The African Quantum Utility" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen>
                 </iframe>
             </div>
-            <p style="font-size:12px;color:var(--text-secondary);margin-top:12px;">
+            <p style="font-size:12px;color:var(--text);margin-top:12px;">
                 <strong>CHSH S=2.76 · 38% above classical · 98.4% correlation</strong><br />
                 Built in Africa · Sovereign · IBM-Verified · Patent-Protected
             </p>
@@ -1196,11 +1025,11 @@
             </div>
             
             <p style="text-align:center;margin-top:16px;font-size:12px;color:var(--text-dim);font-family:'Share Tech Mono',monospace;">
-                <i class="fas fa-lock"></i> Your data is secure · POPIA/GDPR aligned
+                <i class="fas fa-lock"></i> Your data is secure · POPIA-aligned by design
             </p>
         </section>
 
-        <!-- ===== FOOTER ===== -->
+        <!-- ===== FOOTER (ALL LOGOS KEPT) ===== -->
         <footer class="footer">
             <div class="footer-left">
                 <div class="footer-logos">
@@ -1213,19 +1042,18 @@
                     <img src="https://iili.io/COoSb7n.png" alt="Tensora">
                     <img src="https://i.postimg.cc/RV2KrbsB/Uy-K56e-Tmia4km8y-CEQCey-removebg-preview.png" alt="MindCell">
                     <img src="https://i.postimg.cc/8PNSz17S/Quantum-INTERNERT-logo-1.png" alt="Quantum Internet">
-                    <!-- New logos added -->
                     <img src="https://i.postimg.cc/Fz12L2tF/QPay-image.png" alt="QPay">
                     <img src="https://i.postimg.cc/T3ytnBqN/KD-LOGO-IMAGE-removebg-preview.png" alt="Quantum AI Platform">
                 </div>
-                <span style="display:block;margin-top:6px;">© 2026 MindTech Industries · Sovereign Deep-Tech</span>
+                <span style="display:block;margin-top:6px;">© 2026 MindTech Industries (Pty) Ltd · CIPC 2025/276441/07 · B-BBEE Level 1</span>
             </div>
             <div class="footer-right">
                 <div class="footer-quantum">
-                    CHSH S=2.76 · 98.4% · SA 2026/05142<br />
-                    IBM Job: d8uhvl4bp3hs738628cg
+                    CHSH S=2.76 · 98.4% · SA 2026/05142 · PCT 12 May 2027<br />
+                    IBM Jobs: d8uhvl4bp3hs738628cg / d55p3jgnsj9s73b2lj0
                 </div>
                 <span style="display:block;margin-top:4px;font-size:8px;color:var(--text-dim);">
-                    ENSafrica Pro Bono · Matter 0564929
+                    ENSafrica · Dr. Bernard Dippenaar · Matter 0564929
                 </span>
             </div>
         </footer>
@@ -1236,10 +1064,6 @@
     <div class="toast" id="toast"><i class="fas fa-check-circle"></i> <span id="toastMsg">Message sent successfully!</span></div>
 
     <script>
-        // ============================================================
-        // MINDTECH WEBSITE — FULL INTERACTIVE
-        // ============================================================
-
         // Timestamp
         function updateTimestamp() {
             const now = new Date();
@@ -1250,7 +1074,7 @@
         setInterval(updateTimestamp, 1000);
 
         // Toast Notification
-        function showToast(message, type = 'success') {
+        function showToast(message) {
             const toast = document.getElementById('toast');
             const msgSpan = document.getElementById('toastMsg');
             msgSpan.textContent = message;
@@ -1259,7 +1083,7 @@
             toast._timer = setTimeout(() => toast.classList.remove('show'), 4500);
         }
 
-        // ===== FORMSUBMIT HANDLING =====
+        // FormSubmit Handling
         document.getElementById('enquiryForm').addEventListener('submit', function(e) {
             const name = document.getElementById('fullName').value.trim();
             const email = document.getElementById('email').value.trim();
@@ -1290,13 +1114,12 @@
             if (error) {
                 document.getElementById('formError').classList.add('show');
                 document.getElementById('formSuccess').classList.remove('show');
-                showToast('❌ Error sending enquiry. Please try again.', 'error');
+                showToast('❌ Error sending enquiry. Please try again.');
             }
         });
 
         // YouTube IFrame API
         let player;
-
         function onYouTubeIframeAPIReady() {
             player = new YT.Player('youtubePlayer', {
                 events: {
@@ -1305,26 +1128,18 @@
                 }
             });
         }
-
-        function onPlayerReady(event) {
-            console.log('YouTube Player ready.');
-        }
-
+        function onPlayerReady(event) { console.log('YouTube Player ready.'); }
         function onPlayerStateChange(event) {
-            if (event.data == YT.PlayerState.ENDED) {
-                console.log('Video ended.');
-            }
+            if (event.data == YT.PlayerState.ENDED) console.log('Video ended.');
         }
         
-        // Load YouTube API
         const tag = document.createElement('script');
         tag.src = 'https://www.youtube.com/iframe_api';
         const firstScriptTag = document.getElementsByTagName('script')[0];
         firstScriptTag.parentNode.insertBefore(tag, firstScriptTag);
 
         console.log('🚀 MindTech Industries Website · Quantum Utility');
-        console.log('   ⚛️ CHSH S=2.76 · 98.4% · SA 2026/05142');
-        console.log('   📧 Enquiries go to mindtech.industriesai@gmail.com');
+        console.log('   ⚛️ 2 SA Patents · CHSH S=2.76 · 98.4%');
     </script>
 </body>
 </html>
